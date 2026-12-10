@@ -1,0 +1,20 @@
+FORMULARIO DE ACCESO · VANTIA 2027
+
+Archivos: index.html + carpeta imagenes (logo, malla, favicon). No necesita nada más.
+
+Cómo funciona
+- "¿Eres doctor/dentista?"
+  - Sí  -> pide el número de ReTHUS (solo dígitos, mínimo 7).
+           Si es válido -> https://vantiadoctores.vercel.app
+  - No  -> va directo a https://vantiatecnicos.vercel.app
+
+Para cambiar algo, abre index.html y busca en el bloque <script>:
+  DOCTORES   = enlace del catálogo de doctores
+  TECNICOS   = enlace del catálogo de técnicos
+  MIN_DIGITOS = cantidad mínima de dígitos del ReTHUS
+
+Publicar en Vercel: subir esta carpeta a un repositorio de GitHub nuevo
+(por ejemplo vantia_acceso) e importarlo en Vercel. Es un sitio estático.
+
+Nota: la validación solo revisa la cantidad de dígitos; no consulta el registro
+oficial del ReTHUS.
