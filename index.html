@@ -109,7 +109,7 @@ input[aria-invalid="true"]{border-color:var(--err)}
       </div>
     </div>
 
-    <!-- Paso 2: solo si es doctor -->
+    <!-- Paso 2: solo si es odontólogo -->
     <form class="step" id="paso2" hidden novalidate>
       <label for="rethus">Ingresa tu número de ReTHUS</label>
       <p class="help">Es el número de tu registro profesional (mínimo 7 dígitos).</p>
@@ -182,7 +182,7 @@ input[aria-invalid="true"]{border-color:var(--err)}
     } else if (n.length < MIN_DIGITOS) {
       error.textContent = 'El número debe tener al menos ' + MIN_DIGITOS + ' dígitos.';
     } else {
-      ir(DOCTORES, 'Te estamos llevando al catálogo de doctores…');
+      ir(DOCTORES, 'Te estamos llevando al catálogo de odontólogos…');
       return;
     }
     campo.setAttribute('aria-invalid', 'true');
